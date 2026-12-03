@@ -95,7 +95,7 @@ p {
 .tt {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 5px;
     gap: 10px;
 }
